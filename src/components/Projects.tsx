@@ -15,12 +15,7 @@ export default function Projects() {
         {/* Section header */}
         <div className="max-w-2xl">
           <div className="reveal-fade">
-              <span className="section-kicker text-forest-700">Our Portfolio</span>
-          </div>
-          <div className="mt-4 overflow-hidden">
-            <h2 className="section-title reveal-text text-ink-900 text-balance">
-              Our Growth Portfolio
-            </h2>
+              <span className="section-kicker text-forest-700">Our Growth Portfolio</span>
           </div>
           <p className="section-intro reveal-blur mt-4 text-ink-700" style={{ transitionDelay: '0.15s' }}>
             At 22Yards, we develop distinctive hospitality assets that begin with a
